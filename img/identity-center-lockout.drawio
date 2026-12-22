@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="idc-lockout" name="サインイン失敗の検知と無効化">
+    <mxGraphModel dx="1440" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="820" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tokyo" parent="1" style="shape=stencil(pZLBDoIwDIafZndkxOgZ8ewrFJjQMDayTZC3d0tRFqIe9Nb/79eta8d4blsYBEsTBb1g/MTS9GKwBzN7z4gGtfKWjydK7vg+IaMlY59lpMEOonJkjmAQSikoY53RnZiwdksNqlYYdCHLC8bzEqquMfqmatIDBDJEvR5Dc3eqW26eY3UmUKKKwLXLH9jni97S2fEPmCeHz/BXtJLaipfywToiL7bzu2q/uVijlLSE+Igt5S36DLx4AA==);fillColor=#F8FBFE;strokeColor=#789BB9;strokeWidth=1.7;dashed=1;dashPattern=5 4;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry x="40" y="136" width="1360" height="644" as="geometry" />
+        </mxCell>
+        <mxCell id="virginia" parent="1" style="shape=rectangle;fillColor=#F8FBFE;strokeColor=#789BB9;strokeWidth=1.7;dashed=1;dashPattern=5 4;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry x="40" y="472" width="462" height="308" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=36;fontStyle=1;fontFamily=Helvetica;" value="IAM Identity Center ユーザーの自動無効化" vertex="1">
+          <mxGeometry x="39" y="20" width="1360" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=21;fontStyle=0;fontFamily=Helvetica;" value="検証ユーザーのパスワード認証が直近 1 時間に累計 5 回失敗すると、AWS アクセスポータルへの新規サインインをブロックします。" vertex="1">
+          <mxGeometry x="40" y="75" width="1360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="primary" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="62" y="151" width="449" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="primary-symbol" parent="primary" style="shape=mxgraph.aws4.group_region;fillColor=#156C9A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry x="0" y="4" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="primary-name" parent="primary" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#156C9A;fontSize=19;fontStyle=1;fontFamily=Helvetica;" value="東京リージョン（ap-northeast-1）" vertex="1">
+          <mxGeometry x="41" y="0" width="406" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="secondary" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="62" y="487" width="449" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="secondary-symbol" parent="secondary" style="shape=mxgraph.aws4.group_region;fillColor=#156C9A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry x="0" y="4" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="secondary-name" parent="secondary" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#156C9A;fontSize=19;fontStyle=1;fontFamily=Helvetica;" value="バージニア北部リージョン（us-east-1）" vertex="1">
+          <mxGeometry x="41" y="0" width="406" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-jp" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="46" y="233" width="216" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-jp-icon" parent="trail-jp" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="66" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-jp-name" parent="trail-jp" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="AWS CloudTrail" vertex="1">
+          <mxGeometry x="0" y="96" width="216" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-jp-action" parent="trail-jp" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="認証イベントを記録" vertex="1">
+          <mxGeometry x="0" y="125" width="216" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-jp" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="274" y="233" width="226" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-jp-icon" parent="rule-jp" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="71" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-jp-name" parent="rule-jp" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="Amazon EventBridge" vertex="1">
+          <mxGeometry x="0" y="96" width="226" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-jp-action" parent="rule-jp" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="デフォルトバスで検知" vertex="1">
+          <mxGeometry x="0" y="125" width="226" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-us" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="46" y="569" width="216" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-us-icon" parent="trail-us" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="66" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-us-name" parent="trail-us" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="AWS CloudTrail" vertex="1">
+          <mxGeometry x="0" y="96" width="216" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="trail-us-action" parent="trail-us" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="認証イベントを記録" vertex="1">
+          <mxGeometry x="0" y="125" width="216" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-us" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="274" y="569" width="226" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-us-icon" parent="rule-us" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="71" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-us-name" parent="rule-us" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="Amazon EventBridge" vertex="1">
+          <mxGeometry x="0" y="96" width="226" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-us-action" parent="rule-us" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="デフォルトバスで検知" vertex="1">
+          <mxGeometry x="0" y="125" width="226" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bus" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="535" y="233" width="298" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="bus-icon" parent="bus" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge_custom_event_bus_resource;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="107" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="bus-name" parent="bus" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="Amazon EventBridge" vertex="1">
+          <mxGeometry x="0" y="96" width="298" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="bus-action" parent="bus" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="カスタムバスに集約" vertex="1">
+          <mxGeometry x="0" y="125" width="298" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="fn" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="840" y="233" width="210" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="fn-icon" parent="fn" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;fillColor=#E45F00;gradientColor=#FFAB27;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="63" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="fn-name" parent="fn" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="AWS Lambda" vertex="1">
+          <mxGeometry x="0" y="96" width="210" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="fn-action" parent="fn" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="失敗回数を集計" vertex="1">
+          <mxGeometry x="0" y="125" width="210" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="idc" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="1116" y="233" width="280" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="idc-icon" parent="idc" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.single_sign_on;fillColor=#B6193D;gradientColor=#FF535B;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="98" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="idc-name" parent="idc" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="IAM Identity Center" vertex="1">
+          <mxGeometry x="0" y="96" width="280" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="idc-action" parent="idc" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#BB2844;fontSize=18;fontStyle=1;fontFamily=Helvetica;" value="検証ユーザーを無効化" vertex="1">
+          <mxGeometry x="0" y="125" width="280" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="593" y="569" width="358" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="db-icon" parent="db" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;fillColor=#313A9D;gradientColor=#657AFA;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="137" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="db-name" parent="db" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="Amazon DynamoDB" vertex="1">
+          <mxGeometry x="0" y="96" width="358" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="db-action" parent="db" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="失敗回数とイベント ID を保存" vertex="1">
+          <mxGeometry x="0" y="125" width="358" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="logs" parent="1" style="group;connectable=1;" value="" vertex="1">
+          <mxGeometry x="964" y="569" width="372" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="logs-icon" parent="logs" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch;fillColor=#B0084D;gradientColor=#F44785;gradientDirection=north;strokeColor=#FFFFFF;aspect=fixed;outlineConnect=0;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry x="144" y="0" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="logs-name" parent="logs" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#172C44;fontSize=20;fontStyle=1;fontFamily=Helvetica;" value="Amazon CloudWatch Logs" vertex="1">
+          <mxGeometry x="0" y="96" width="372" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="logs-action" parent="logs" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="実行ログを 7 日間保持" vertex="1">
+          <mxGeometry x="0" y="125" width="372" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="record-jp" parent="1" edge="1" source="trail-jp-icon" target="rule-jp-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-jp" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=17;fontStyle=0;fontFamily=Helvetica;" value="認証失敗" vertex="1">
+          <mxGeometry x="194" y="234" width="151" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="record-us" parent="1" edge="1" source="trail-us-icon" target="rule-us-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-us" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=17;fontStyle=0;fontFamily=Helvetica;" value="認証失敗" vertex="1">
+          <mxGeometry x="194" y="570" width="151" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="merge" parent="1" style="ellipse;strokeColor=none;fillColor=#364F6B;" value="" vertex="1">
+          <mxGeometry x="562" y="271" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="jp-bus" parent="1" edge="1" source="rule-jp-icon" target="merge" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;endArrow=none;targetPerimeterSpacing=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="us-bus" parent="1" edge="1" source="rule-us-icon" target="merge" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;endArrow=none;targetPerimeterSpacing=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="566" y="611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="combined" parent="1" edge="1" source="merge" target="bus-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;sourcePerimeterSpacing=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="forward" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="イベント転送" vertex="1">
+          <mxGeometry x="433" y="230" width="192" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="invoke" parent="1" edge="1" source="bus-icon" target="fn-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="invoke-label" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="起動" vertex="1">
+          <mxGeometry x="730" y="230" width="170" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="disable" parent="1" edge="1" source="fn-icon" target="idc-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=3.2;strokeColor=#BB2844;endArrow=block;endFill=1;endSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="threshold" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#BB2844;fontSize=18;fontStyle=1;fontFamily=Helvetica;" value="5 回目の失敗" vertex="1">
+          <mxGeometry x="990" y="227" width="218" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="operation" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#BB2844;fontSize=19;fontStyle=1;fontFamily=Helvetica;" value="UpdateUser" vertex="1">
+          <mxGeometry x="987" y="288" width="228" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="new-status" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#BB2844;fontSize=17;fontStyle=0;fontFamily=Helvetica;" value="userStatus = DISABLED" vertex="1">
+          <mxGeometry x="1124" y="391" width="264" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="count" parent="1" edge="1" source="fn" target="db-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.7;strokeColor=#364F6B;endArrow=block;endFill=1;endSize=8;exitX=0.4;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;startArrow=block;startFill=1;startSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="924" y="468" />
+              <mxPoint x="772" y="468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="report" parent="1" edge="1" source="fn" target="logs-icon" style="edgeStyle=none;rounded=1;arcSize=12;html=0;strokeWidth=2.3;strokeColor=#687F93;endArrow=block;endFill=1;endSize=8;exitX=0.6;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;sourcePerimeterSpacing=6;targetPerimeterSpacing=7;dashed=1;dashPattern=4 3;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="966" y="468" />
+              <mxPoint x="1150" y="468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="readwrite" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="回数を読み書き" vertex="1">
+          <mxGeometry x="615" y="494" width="142" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="logging" parent="1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=visible;spacing=0;fontColor=#435974;fontSize=18;fontStyle=0;fontFamily=Helvetica;" value="ログ出力" vertex="1">
+          <mxGeometry x="1155" y="494" width="115" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
